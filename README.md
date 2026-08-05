@@ -1,3 +1,11 @@
+[English](./README.en.md)
+
+<!-- codex-github-rules:bilingual-summary -->
+> **中文简介**：Crash Course Philosophy 系列视频的中文结构化总结
+>
+> **English summary**: Structured Chinese summaries of the Crash Course Philosophy video series
+
+---
 # 《Crash Course Philosophy》《速成哲学课》
 
 这是一个从B站视频 [BV1fx411b7Hp](https://www.bilibili.com/video/BV1fx411b7Hp) 总结的哲学速成课程笔记仓库。
